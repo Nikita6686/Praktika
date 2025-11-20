@@ -1,0 +1,11 @@
+C:\Users\Никита\Desktop\УП\AttendanceSystem\AttendanceSystem\bin\x64\Debug\AttendanceSystem.exe.config
+C:\Users\Никита\Desktop\УП\AttendanceSystem\AttendanceSystem\bin\x64\Debug\AttendanceSystem.exe
+C:\Users\Никита\Desktop\УП\AttendanceSystem\AttendanceSystem\bin\x64\Debug\AttendanceSystem.pdb
+C:\Users\Никита\Desktop\УП\AttendanceSystem\AttendanceSystem\obj\x64\Debug\AttendanceSystem.csproj.AssemblyReference.cache
+C:\Users\Никита\Desktop\УП\AttendanceSystem\AttendanceSystem\obj\x64\Debug\AttendanceSystem.AuthForm.resources
+C:\Users\Никита\Desktop\УП\AttendanceSystem\AttendanceSystem\obj\x64\Debug\AttendanceSystem.Properties.Resources.resources
+C:\Users\Никита\Desktop\УП\AttendanceSystem\AttendanceSystem\obj\x64\Debug\AttendanceSystem.TableViewForm.resources
+C:\Users\Никита\Desktop\УП\AttendanceSystem\AttendanceSystem\obj\x64\Debug\AttendanceSystem.csproj.GenerateResource.cache
+C:\Users\Никита\Desktop\УП\AttendanceSystem\AttendanceSystem\obj\x64\Debug\AttendanceSystem.csproj.CoreCompileInputs.cache
+C:\Users\Никита\Desktop\УП\AttendanceSystem\AttendanceSystem\obj\x64\Debug\AttendanceSystem.exe
+C:\Users\Никита\Desktop\УП\AttendanceSystem\AttendanceSystem\obj\x64\Debug\AttendanceSystem.pdb
